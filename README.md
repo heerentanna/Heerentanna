@@ -1,47 +1,46 @@
-# 💫 About Me:
-🔭 I’m currently working on  
-- Developing AI-driven SEO workflows (AI SEO, GEO, and AEO).  
-- Creating automation tools for keyword research, content optimization, and reporting.  
-- Building SEO dashboards using Google Analytics, Search Console, and AI integrations.  
+## 🚀 About Me
 
-👯 I’m looking to collaborate on  
-- Open-source projects related to SEO automation, digital marketing, and analytics.  
-- AI + SEO experiments (prompt engineering, AI share buttons, semantic search).  
-- Growth hacking strategies that merge SEO, content, and automation.  
+I'm Heeren Tanna, an AI Search & SEO Consultant with 18+ years of experience helping businesses grow through organic search, content strategy, and marketing automation.
 
-🌱 I’m currently learning  
-- Advanced prompt engineering for AI-driven marketing.  
-- Automation workflows with n8n, Zapier, and APIs.  
-- Schema markup strategies for SEO-rich results.  
+My current focus is helping brands improve visibility across Google and AI-powered search platforms including ChatGPT, Gemini, Claude, and Perplexity through Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO).
 
-💬 Ask me about  
-- SEO (Technical SEO, AI SEO, GEO, and AEO).  
-- Content strategy & digital growth frameworks.  
-- Automating reports with Google Analytics, GSC, and HubSpot.  
+### 🔭 Currently Working On
 
-⚡ Fun fact  
-- I once boosted organic traffic for a website by 300% in 6 months using AI + SEO automation!  
+* AI Search Optimization frameworks for ChatGPT, Gemini, Claude, and Perplexity
+* SEO automation workflows using AI and APIs
+* Technical SEO audits and enterprise SEO strategies
+* Content systems designed for both search engines and AI assistants
+* Internal linking and topical authority automation
 
----
+### 🌱 Currently Learning
 
-# 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heerentanna)  
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/heerentanna)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://www.heerentanna.com)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)  
+* Agentic AI workflows for marketing teams
+* Advanced prompt engineering
+* Retrieval-Augmented Generation (RAG) systems
+* AI-powered search and recommendation systems
 
----
+### 🤝 Open to Collaborate On
 
-# 💻 Tech/SEO Stack:
-![SEO](https://img.shields.io/badge/SEO-Expert-blue)  
-![AI SEO](https://img.shields.io/badge/AI--SEO-Growth-brightgreen)  
-![AEO](https://img.shields.io/badge/AEO-Search-orange)  
-![GEO](https://img.shields.io/badge/GEO-Optimization-purple)  
-![Google Analytics](https://img.shields.io/badge/Google%20Analytics-GA4-orange)  
-![Search Console](https://img.shields.io/badge/Search%20Console-GSC-blue)  
-![HubSpot](https://img.shields.io/badge/HubSpot-CRM-red)  
-![WordPress](https://img.shields.io/badge/WordPress-Development-21759b)  
-![n8n](https://img.shields.io/badge/n8n-Automation-pink)  
-![Zapier](https://img.shields.io/badge/Zapier-Integration-fc8c03)  
-![Schema Markup](https://img.shields.io/badge/Schema-Markup-lightgrey)  
-![Core Web Vitals](https://img.shields.io/badge/Core%20Web%20Vitals-Optimization-brightgreen)  
+* SEO and AI Search experiments
+* Open-source marketing automation projects
+* GEO and AEO research initiatives
+* Data-driven growth marketing frameworks
+
+### 💬 Ask Me About
+
+* Technical SEO
+* AI Search Optimization (GEO & AEO)
+* Content Strategy
+* Marketing Automation
+* Google Search Console & Analytics
+* Organic Growth Systems
+
+### 📈 Selected Results
+
+* Increased organic traffic by 300%+ through SEO and automation
+* Led SEO initiatives across startups and enterprise organizations
+* Built scalable reporting and automation systems that save hundreds of hours annually
+
+### ⚡ Fun Fact
+
+I enjoy building AI-powered systems that automate repetitive marketing tasks so teams can focus on strategy and growth.
